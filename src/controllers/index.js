@@ -1,0 +1,23 @@
+module.exports = {
+    adminProfile: require("./adminProfile.controller"),
+    employeeProfile: require("./employeeProfile.controller"),
+    role: require("./role.controller"),
+    category: require("./category.controller"),
+    subCategory: require("./subCategory.controller"),
+    brand: require("./brand.controller"),
+    product: require("./product.controller"),
+    batch: require("./batch.controller"),
+    wareHouse: require("./wareHouse.controller"),
+    supplier: require("./supplier.controller"),
+    inventoryManage: require("./inventoryManage.controller"),
+    lead: require("./lead.controller"),
+    segment: require("./segment.controller"),
+    customTag: require("./customTag.controller"),
+    clientLead: require("./clientLead.controller"),
+    order: require("./order.controller"),
+    quotation: require("./quotation.controller"),
+    invoiceData: require("./invoiceData.controller"),
+    generalSetting: require("./generalSetting.controller"),
+    unit: require("./unit.controller"),
+    reports:require('./reports.controller')
+}
